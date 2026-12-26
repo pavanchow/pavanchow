@@ -76,6 +76,10 @@ Systems tools written from scratch, each its own repo with a live page. Full set
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
+## Support my work
+
+If my projects or research have helped you, [GitHub Sponsors](https://github.com/sponsors/pavanchow) is one way to support my independent research, hardware testing, documentation, and long-term maintenance.
+
 ## 🌐 Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pavanchow.gitlab.io-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pavanchow.gitlab.io)
