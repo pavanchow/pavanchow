@@ -4,13 +4,13 @@
 
 <div align="center">
   <a href="https://pavanchow.gitlab.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=700&color=58A6FF&center=true&vCenter=true&width=780&lines=27+assigned+CVEs+%C2%B7+25+public+disclosures;SSRF+%C2%B7+IDOR+%C2%B7+Auth+Bypass+%C2%B7+Path+Traversal;Active+on+HackerOne+%C2%B7+Bugcrowd+%C2%B7+Meta" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=700&color=58A6FF&center=true&vCenter=true&width=780&lines=28+assigned+CVEs+%C2%B7+26+public+disclosures;SSRF+%C2%B7+IDOR+%C2%B7+Auth+Bypass+%C2%B7+Path+Traversal;Active+on+HackerOne+%C2%B7+Bugcrowd+%C2%B7+Meta" alt="typing"/>
   </a>
 </div>
 
 <div align="center">
 
-[![CVEs](https://img.shields.io/badge/CVEs-27%20Assigned-58a6ff?style=for-the-badge)](https://pavanchow.github.io/cve/)
+[![CVEs](https://img.shields.io/badge/CVEs-28%20Assigned-58a6ff?style=for-the-badge)](https://pavanchow.github.io/cve/)
 [![Apple](https://img.shields.io/badge/Credited-Apple-111111?style=for-the-badge&logo=apple&logoColor=white)](https://support.apple.com/en-us/128072)
 [![CISA](https://img.shields.io/badge/Credited-CISA-005288?style=for-the-badge)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-230-01)
 [![NSA](https://img.shields.io/badge/Credited-NSA-1f3864?style=for-the-badge)](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r)
@@ -23,7 +23,7 @@ Security researcher and penetration tester. I find and responsibly disclose vuln
 
 [About Pavan Nallamothu](https://pavanchow.github.io/about/) · [Pavan Nallamothu's vulnerability research and coordinated-disclosure record](https://pavanchow.gitlab.io) and [the offensive security tooling and exploit lab](https://pavanchow.github.io).
 
-- 🛡️ **27 assigned CVEs** with [25 public disclosures](https://pavanchow.gitlab.io/verification.html). Apple, CISA, the NSA and NASA have credited my research.
+- 🛡️ **28 assigned CVEs** with [26 public disclosures](https://pavanchow.gitlab.io/verification.html). Apple, CISA, the NSA and NASA have credited my research.
 - 🎯 Active on HackerOne, Bugcrowd, Google VRP, Apple Security Bounty, and Meta
 - 🔎 Focus areas: SSRF, broken access control, IDOR, path traversal, source-code auditing
 - 📍 Jersey City, NJ
@@ -34,6 +34,7 @@ Security researcher and penetration tester. I find and responsibly disclose vuln
 
 | CVE | Target | Class | Severity |
 | :-- | :-- | :-- | :-- |
+| [`CVE-2026-162630`](https://pavanchow.github.io/cve/CVE-2026-162630.html) | Fast DDS (shared credit) | StatelessReader fragment handling | 🔴 High |
 | [`CVE-2026-161962`](https://pavanchow.github.io/cve/CVE-2026-161962.html) | Fast DDS (shared credit) | CryptoToken deserialization | 🔴 High |
 | [`CVE-2026-160085`](https://pavanchow.github.io/cve/CVE-2026-160085.html) | Portainer (shared credit) | Missing authorization | 🔴 High |
 | [`CVE-2026-156845`](https://pavanchow.github.io/cve/CVE-2026-156845.html) | Zeek | HTTP analysis inconsistency | 🟠 Medium |
